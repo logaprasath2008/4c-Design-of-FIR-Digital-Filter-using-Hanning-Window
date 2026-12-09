@@ -69,6 +69,8 @@ title('Frequency Response of FIR LPF using Hanning Window');
 
 # OUTPUT: 
 
+<img width="753" height="717" alt="image" src="https://github.com/user-attachments/assets/3fe3641c-3a14-4194-ac8a-3b5e69d11121" />
+
 
 # RESULT: 
 
